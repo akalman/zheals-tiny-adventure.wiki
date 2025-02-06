@@ -13,7 +13,7 @@ Dungeon 2(Kuma): Cursed Forest area
 Premise: Kuma’s cat Misty has gone missing and needs to be found.
 Enemies in dungeon: Cursed, giant spiders, snakes, foresty baddies.
 Boss: A huge cat, which can imply that Misty has turned into a beast because of bad curse in forest. Feels bad, but it needs to be defeated. Once defeated, Zheal is sadge, but then Misty turns up, safe and sound.
-Misty is returned to Kuma, new skills/class/etc. unlocked.
+Misty is returned to Kuma, new skills/class/etc. unlocked. Maybe a set of Misty-related skills?
 
 Dungeon 3(Jalis): Moonshine Cavern
 Premise: A hungover Jalis has forgotten everything from last night, and he is trying to figure out why *REDACTED* has happened. You are asked to investigate the cavern, which is the only connection to this mystery:
