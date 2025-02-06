@@ -11,7 +11,7 @@ Once all quests/dungeons are clear, the Reactor opens up, revealing the final du
 
 MOD quest Dungeon 1(Obo): Thieves Hideout
 Premise: Obo’s precious figurines have been stolen by thieves, Zheal is requested madgely to retrieve these. 
-Enemies in dungeon: thieves/bandits(headphone thief, rare enemy?(-Rosa)) their wolf/other similar companions.
+Enemies in dungeon: Duddler thieves/bandits(headphone thief, rare enemy?(-Rosa)) 
 Boss: Knives McGee, Bad Lungs Pete, Monkiboi(-Jolly)
 Once beaten, figurines are retrieved from the thieves and returned to Obo. New skills/class etc. unlocked. Maybe a banana weapon, that Obo gives, exclaiming: I hate bananas!
 
