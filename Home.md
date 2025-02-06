@@ -39,7 +39,7 @@ Enemies: Fish(maybe inspired by the most annoying fish to catch from BOF3?)
 
 Boss: 
 
-After defating boss(last valuable in boss room), Zheal returns stuff to Aekki and gains new abilities. Also Aekki starts building new ship for later content :)
+After defating boss(last blueprint is in boss room), Zheal returns them to Aekki and gains new abilities. Also Aekki starts building new ship for later content :)
 
 _**Dungeon 4(Jalis): Moonshine Cavern**_
 
@@ -51,8 +51,17 @@ Boss: Drunk Jalis(wow, plot twist), he needs sense beaten into him.
 
 Mystery solved; Jalis needs to stay off the sauce for a while. New skills/class/etc unlocked. Maybe almdudler bottle upgrade?
 
-Dungeon 5(Emunisa- the merchant) : 
+Dungeon 5(Jolly - the Reactor Overseer)
 
-Premise: 
+Premise: Jolly has a bad feeling of what is about to happen, and needs Zheal to further investigate the source of his worries. Jolly opens up a unrestricted area of the Reactor for exploration. Maybe the Reactor has been emitting too much Duddler energy(which is outer god type shit), and this is just not good, since you should only have 2-3 duddler a day max.
+
+Enemies in dungeon: versions of earlier enemies, only DUDDLIFIED, therefore more powerful
+
+Boss:  Zheal himself, only a DUDDLIFIED version, created by the outer gods in hopes to thwart Zheal, and prove that Almdudler is superior. He has Zheals abilities, but modified and more potent. 
+
+Once defeated, Zheal returns to Jolly, and tells about the messed up things he witnessed. Jolly reveals the final piece of the puzzle.
+Aekki's new ship is built, and Zheal is ready for the FINAL BATTLE.
+
+Final dungeon: The Island of INFINITE, OMNIPOTENT ALMDUDDLER ORIGINS
 
 
