@@ -11,8 +11,8 @@ Once all quests/dungeons are clear, the Reactor opens up, revealing the final du
 
 MOD quest Dungeon 1(Obo): Thieves Hideout
 Premise: Obo’s precious figurines have been stolen by thieves, Zheal is requested madgely to retrieve these. 
-Enemies in dungeon: thieves/bandits, their wolf/other similar companions.
-Boss: Thief King, who rides a bigger, more monkaS version of the wolves.
+Enemies in dungeon: thieves/bandits(headphone thief, rare enemy?(-Rosa)) their wolf/other similar companions.
+Boss: Knives McGee, Bad Lungs Pete, Monkiboi(-Jolly)
 Once beaten, figurines are retrieved from the thieves and returned to Obo. New skills/class etc. unlocked. Maybe a banana weapon, that Obo gives, exclaiming: I hate bananas!
 
 Dungeon 2(Kuma): Cursed Forest area
