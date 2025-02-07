@@ -23,7 +23,7 @@ _**Dungeon 2(Kuma): Cursed Forest area**_
 
 Premise: Kuma’s cat Misty has gone missing and needs to be found.
 
-Enemies in dungeon: Cursed, giant spiders, snakes, foresty baddies.
+Enemies in dungeon: Cursed, giant spiders, snakes, foresty baddies. These enemies as most others are placeholder ideas until enemies have been decided.
 
 Boss: A huge cat, which can imply that Misty has turned into a beast because of bad curse in forest. Feels bad, but it needs to be defeated. Once defeated, Zheal is sadge, but then Misty turns up, safe and sound.
 
