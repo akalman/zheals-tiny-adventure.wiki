@@ -4,7 +4,7 @@ Welcome to the zheals-tiny-adventure wiki!
 **Dungeon ideas**
 
 **Hub area**
-The Reactor: Here you find all the MOD NPC:s that need help with their problems(these are main quests). 
+The Reactor: Here you find all the MOD NPC:s that need help with their problems(these are main quests). Maybe a village as the centerpoint of hub with rector-esque landscape/tiling.
 Maybe it is easier balancing/mechanic wise to have a set order in which you complete these as opposed to the freedom of choosing. 
 Once all quests/dungeons are clear, the Reactor opens up, revealing the final dungeon. Whenever you return here, "Back to the reactor"-prompt shows up.
 
