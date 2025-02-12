@@ -57,9 +57,10 @@ Dungeon 5(Jolly - the Reactor Overseer)
 
 Premise: Jolly reveals to Zheal that there is a legend, that Almdudler is actually more than just a performance-enhancing item to people. Legend says that it was brought to the world by gods of some kind, as a gift/curse to humanity, that would result in conflict, and ultimately do decide, who was capable of handling Almdudler the best. A new, lower area of the hub is revealed, which is said to house the source of which Almdudler is produced from. Zheal goes to investigate, and Jolly joins the party.
  
-Enemies in dungeon: versions of earlier enemies, only DUDDLIFIED, therefore more powerful
+Enemies in dungeon: versions of earlier enemies, only DUDDLIFIED, therefore more powerful. 
 
-Boss:  Once at the source, Yoshi reveals himself to have been watching Zheal all along his journey, gathering close information on him to be a potential first human vessel for the A.D. gods. Yoshi is impressed, but wants to test Zheal one more time by creating a clone of Zheal, which emits a aura similar to Imposty(maybe one more boss between the story that houses this aura?), and a battle commences. Boss Zheal has Zheal's abilities, only more powerful. 
+Boss: Once at the source, Yoshi reveals himself to have been watching Zheal all along his journey, gathering close information on him to be a potential first human vessel for the A.D. gods. Yoshi, Imposty, (and Nanaki?) are revealed to be vessels that the A.D. gods have controlled, to further impact the human world to their liking.  Yoshi is impressed but Zheal's efforts, but wants to test him one more time by creating a clone of Zheal, which emits a aura similar to Imposty(maybe one more boss between the story that houses this aura?), and a battle commences. 
+Boss Zheal has Zheal's abilities, only more powerful.
 
 Once defeated, Yoshi gives a choice to Zheal(Myria reference): Will Zheal accept the power of Alm, and become the human vessel of the gods to potently rule the world? If yes, poopoo ending. If no, the final battle commences.
 
